@@ -3,7 +3,7 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME = "YOUR_DOCKERHUB_USERNAME/student-app"
+        IMAGE_NAME = "YOUR_DOCKERHUB_USERNAME/jenkins_cicd_exam"
         TAG = "${BUILD_NUMBER}"
     }
 
@@ -12,7 +12,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/YOUR_GITHUB_USERNAME/student-app.git'
+                    url: 'https://github.com/YOUR_GITHUB_USERNAME/jenkins-exam.git'
             }
         }
 
